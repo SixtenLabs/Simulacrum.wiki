@@ -7,7 +7,7 @@ Example:
 
 MovementProcessor:
 
-Updates the positions of object each tick. Processes all entities that have at least a transform component and a velocity component.
+Processes all entities that have at least a transform component and a velocity component each update tick.
 
 Aspect = TransformComponent + VelocityComponent
 
