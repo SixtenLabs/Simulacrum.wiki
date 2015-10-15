@@ -1,0 +1,3 @@
+## Definition
+
+An ECS follows the composition over inheritance principle that allows greater flexibility in defining entities where every object in a game's scene is an **Entity** (e.g. enemies, bullets, vehicles, etc.). Every **Entity** consists of one or more **Components** which add additional behavior or functionality. Therefore the behavior of an **Entity** can be changed at runtime by adding or removing **Components**. This eliminates the ambiguity problems of deep and wide inheritance hierarchies that are difficult to understand, maintain and extend. Common ECS approaches are highly compatible and often combined with Data-oriented design techniques.
