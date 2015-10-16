@@ -20,11 +20,14 @@ Aspect = TransformComponent + VelocityComponent
 
 ## Design
 
-* Component:
-   * Unique ID: integer
-   * Unique ID: Property Name = AspectMask
-   * Unique ID: Assigned when component is registered with a simulator.
-* Processor:
-
+* Component
+  * AspectMask
+    * Unique ID
+    * integer
+    * Assigned when component is registered with a simulator.
+    * Never serialized. Only lives during runtime.
+* Processor
+  * Aspect
+ 
 
 
