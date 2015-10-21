@@ -1,6 +1,6 @@
 ## Definition
 
-An Entity Handle is as close as we get to actually having an entity. The handle holds the ID of an entity, an lookup index, and an Aspect Mask. 
+An Entity Handle is as close as we get to actually having an entity. The handle holds the ID of an entity, a lookup index, and an Aspect Mask. 
 
 ## Design
 
